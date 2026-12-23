@@ -1,0 +1,8 @@
+genre,total_streams,avg_listen_sec,avg_completion_pct,skip_rate_pct,total_revenue
+Pop,2377,133.3,59.34,26.59,5.93
+Hip-Hop,2108,128.3,53.53,34.35,4.9
+Indie,1798,136.9,58.06,27.7,4.34
+Electronic,1393,127.8,52.78,35.53,3.21
+Rock,1218,129.6,57.55,28.57,2.95
+Classical,707,139.2,59.19,28.01,1.76
+Unknown,399,136.2,56.26,29.32,0.94

@@ -1,0 +1,14 @@
+issue,rule_applied,rows_affected
+Missing user region,Imputed NULL region with 'Unknown',20
+Inconsistent region casing/spaces,Trimmed whitespace and mapped to canonical region names,25
+Inconsistent subscription_tier text,Trimmed whitespace and standardized to Title Case,25
+Missing track genre,Imputed NULL genre with 'Unknown',8
+Inconsistent genre casing/spaces,Trimmed whitespace and mapped to canonical genre names,15
+Invalid track release_year (>2025),Replaced out-of-range release_year with median (2020),5
+Duplicate stream_id rows,Dropped exact duplicate stream_id keeping first occurrence,150
+Missing device_type,Imputed NULL device_type with 'Unknown',250
+Inconsistent device_type casing/spaces,Trimmed whitespace and standardized to Title Case,300
+Missing listen_duration_sec,Imputed NULL duration with median by skipped status,220
+Negative listen_duration_sec,Replaced negative durations with median by skipped status,80
+listen_duration_sec > track duration,Capped excessive listen_duration_sec to track duration_sec,101
+Negative revenue_usd,Replaced negative revenue_usd with 0.0,45

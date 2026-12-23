@@ -1,0 +1,16 @@
+subscription_tier,device_type,genre,total_streams,skip_rate_pct
+Free,Mobile,Electronic,410,44.39
+Free,Mobile,Hip-Hop,580,43.97
+Free,Smart Speaker,Rock,72,43.06
+Free,Mobile,Classical,204,42.65
+Free,Desktop,Classical,65,41.54
+Free,Smart Speaker,Electronic,88,40.91
+Free,Web,Hip-Hop,88,40.91
+Free,Desktop,Electronic,118,39.83
+Free,Desktop,Rock,112,38.39
+Free,Desktop,Hip-Hop,228,36.84
+Free,Smart Speaker,Indie,107,36.45
+Free,Mobile,Pop,703,36.13
+Free,Mobile,Indie,548,35.58
+Premium,Web,Electronic,69,34.78
+Free,Desktop,Pop,228,34.65

@@ -1,0 +1,13 @@
+region,subscription_tier,total_streams,active_users,total_revenue,rev_per_user
+Asia-Pacific,Premium,1052,53,4.0,0.0755
+Asia-Pacific,Free,1301,64,1.47,0.0229
+Europe,Premium,1311,65,4.86,0.0748
+Europe,Free,986,50,1.06,0.0213
+Latin America,Premium,483,25,1.82,0.0726
+Latin America,Free,608,31,0.7,0.0225
+Middle East & Africa,Premium,308,15,1.12,0.0746
+Middle East & Africa,Free,347,18,0.39,0.0215
+North America,Premium,1573,77,5.92,0.0768
+North America,Free,1643,82,1.81,0.0221
+Unknown,Premium,175,9,0.65,0.0725
+Unknown,Free,213,11,0.23,0.0211

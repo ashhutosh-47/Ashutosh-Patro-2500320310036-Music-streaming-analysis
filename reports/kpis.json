@@ -1,0 +1,9 @@
+{
+  "total_streams": 10000,
+  "unique_active_users": 500,
+  "total_revenue_usd": 24.03,
+  "avg_listen_duration_sec": 132.21,
+  "skip_rate_pct": 30.12,
+  "avg_completion_pct": 56.62,
+  "premium_stream_share_pct": 49.02
+}

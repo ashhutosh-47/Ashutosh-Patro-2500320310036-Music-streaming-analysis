@@ -1,0 +1,4 @@
+engagement_bucket,total_streams,pct_of_streams,total_revenue
+1. Skipped (<30s),3012,30.12,2.37
+2. Partial (30s-75%),3126,31.26,9.69
+3. Full Listen (>=75%),3862,38.62,11.97
